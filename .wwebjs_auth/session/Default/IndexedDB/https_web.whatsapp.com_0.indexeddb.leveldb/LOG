@@ -1,0 +1,15 @@
+2026/03/27-14:38:13.367 5d8 Reusing MANIFEST C:\ERPPrime\ExpertBot\bot-server\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/27-14:38:13.367 5d8 Recovering log #444
+2026/03/27-14:38:13.398 5d8 Reusing old log C:\ERPPrime\ExpertBot\bot-server\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000444.log 
+2026/03/27-14:38:19.791 3c5c Level-0 table #454: started
+2026/03/27-14:38:19.816 3c5c Level-0 table #454: 1152537 bytes OK
+2026/03/27-14:38:19.818 3c5c Delete type=0 #444
+2026/03/27-14:38:19.826 3c5c Compacting 1@1 + 9@2 files
+2026/03/27-14:38:19.884 3c5c Generated table #455@1: 63282 keys, 2219245 bytes
+2026/03/27-14:38:19.933 3c5c Generated table #456@1: 30500 keys, 2204954 bytes
+2026/03/27-14:38:19.990 3c5c Generated table #457@1: 58810 keys, 2228283 bytes
+2026/03/27-14:38:20.005 3c5c Generated table #458@1: 3753 keys, 2144617 bytes
+2026/03/27-14:38:20.044 3c5c Generated table #459@1: 30423 keys, 2210952 bytes
+2026/03/27-14:38:20.077 3c5c Generated table #460@1: 40014 keys, 1300859 bytes
+2026/03/27-14:38:20.077 3c5c Compacted 1@1 + 9@2 files => 12308910 bytes
+2026/03/27-14:38:20.078 3c5c compacted to: files[ 0 0 6 0 0 0 0 ]
